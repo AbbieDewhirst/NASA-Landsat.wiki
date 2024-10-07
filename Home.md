@@ -15,7 +15,7 @@ Head over to [nasa.matp101.com](https://nasa.matp101.com)
 * Alternatively you can place a marker by clicking anywhere on the map
 * You can now see an annotation with a puck with lon lat point with a couple of buttons, you will also see a recent satellite scene bounding box (this is the outline of the most recent image captured by Landsat 8 or Landsat 9) 
 
-![image](https://github.com/user-attachments/assets/f8c3dad2-0dd4-4b26-9e71-c74d6118e910)
+![image](https://github.com/user-attachments/assets/b9669d6b-1c2b-4d5d-a041-d96ba6814a81)
 ![image](https://github.com/user-attachments/assets/70eb3ee7-c4cb-4663-a924-2028a9661d71)
 
 ### Request Scene Download
