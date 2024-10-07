@@ -11,7 +11,7 @@ Head over to [nasa.matp101.com](https://nasa.matp101.com)
 
 ### Selecting a position on the map
 
-* Go to the top left hamburger menu and enter coordinates and click `Add Marker`, you can additionally export your markers in a CSV
+* Go to the top left hamburger menu and enter coordinates and click `Add Marker`
 * Alternatively you can place a marker by clicking anywhere on the map
 * You can now see an annotation with a puck with lon lat point with a couple of buttons, you will also see a recent satellite scene bounding box (this is the outline of the most recent image captured by Landsat 8 or Landsat 9) 
 
